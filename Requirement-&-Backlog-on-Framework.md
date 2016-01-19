@@ -32,5 +32,5 @@ structure. FW is the abbr. for framework. -T means this is a temporary requireme
     * Generate log to console
     * Generate log with different levels
     * Generate log depends on module selections
-### FW-7-b printer	
+### FW-7-T Web printer	
     * Implement class which can show GCS checking results on webpage
