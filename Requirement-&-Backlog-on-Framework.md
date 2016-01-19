@@ -1,7 +1,11 @@
 # Description
+
 Below content is formatted in 
+
     RequirementID----Requirement short description
+
     * Sub detail backlog
+
 structure. FW is the abbr. for framework. -T means this is a temporary requirement.
 
 # Requirements
